@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">T4r4L Endpoint Manager</string>
+    <string name="device_admin_description">Prototyp administracji urządzeniem. Aplikacja nie nakłada polityk automatycznie.</string>
+</resources>
